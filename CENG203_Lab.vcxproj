@@ -137,8 +137,7 @@
     <Manifest>
       <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
-  </ItemDefinitionGroup>
-    <ItemGroup>
+  <ItemGroup>
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Labs\Week02.cpp" />
     <ClCompile Include="Labs\Week03.cpp" />
@@ -149,6 +148,7 @@
     <ClCompile Include="Labs\Week08.cpp" />
     <ClCompile Include="Labs\Week09.cpp" />
     <ClCompile Include="Labs\Week10.cpp" />
+    <ClCompile Include="Labs\Week11.cpp" />
     <ClCompile Include="LinkedList\LinkedList.cpp" />
     <ClCompile Include="LinkedList\CircularList.cpp" />
     <ClCompile Include="LinkedList\DoublyLinkedList.cpp" />
@@ -167,6 +167,7 @@
     <ClCompile Include="Hash\HashTableOpen.cpp" />
     <ClCompile Include="Graph\Graph.cpp" />
     <ClCompile Include="Graph\WeightedGraph.cpp" />
+    <ClCompile Include="Strings\StringOps.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Labs\Labs.h" />
@@ -191,6 +192,7 @@
     <ClInclude Include="Hash\HashTableOpen.h" />
     <ClInclude Include="Graph\Graph.h" />
     <ClInclude Include="Graph\WeightedGraph.h" />
+    <ClInclude Include="Strings\StringOps.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
